@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 <img width="1200" height="475" alt="徕控Banner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
@@ -98,3 +99,6 @@ npm run preview
 ## 许可证
 
 Copyright © 2024 徕控. All rights reserved.
+=======
+# livecontrol
+>>>>>>> 19e643bf6290ae6b4cde0f9ee7e757ea234ca47d
